@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+.vercel
+*.log
+.env*
+.codex_pydeps
+Untitled6_chrome*.png
+.next-dev*.log
+.vercel-*.log
+mutedllc-namecheap-upload.zip
+XUNDD_LLC_Publication_Instructions.md
